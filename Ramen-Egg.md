@@ -6,13 +6,13 @@
 * 1 Tsp Sugar
 * Ice 
 
-#Steps for the marinade
+# Steps for the marinade
 1. Put marinade ingredients in a pan 
 2. Bring the mixture to a boil
 3. Reduce heat to unknown amount, maybe medium. Simmer for 1 minute. 
 3. Take mixture off heat and let it cool completely before putting eggs in. 
 
-#Steps for the eggs 
+# Steps for the eggs 
 1. Bring water to a violent boil. 
 2. Lower eggs gently into  boiling water. Lower the heat to a mild boil. 
 3. Wait exactly 7 minutes. Set a timer. 
@@ -25,5 +25,5 @@
 10. Refrigerate for 8 hours 
 11. Warm up the eggs by putting the whole bag in warm water. 
 
-#Notes
+# Notes
 * I know if I leave them in the marinade for too long they can get too salty but I don't know how long is too long. 
