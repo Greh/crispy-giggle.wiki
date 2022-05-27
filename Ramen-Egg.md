@@ -26,4 +26,6 @@
 11. Warm up the eggs by putting the whole bag in warm water. 
 
 # Notes
-* I know if I leave them in the marinade for too long they can get too salty but I don't know how long is too long. 
+* I know if I leave them in the marinade for too long they can get too salty but I don't know how long is too long.
+
+[source](https://www.justonecookbook.com/ramen-egg/) 
