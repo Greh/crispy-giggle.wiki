@@ -18,7 +18,7 @@ Optional:
 # Instructions
 Much like stir fry, most of the steps are parallelizable and then everything is combined at the end 
 
-##Order independent and parallelizable steps 
+## Order independent and parallelizable steps 
 
 Make chow mein sauce 
 1. Combine oyster sauce, sesame oil, soy sauce, chicken broth, granulated sugar, and corn starch and whisk together  
@@ -32,7 +32,7 @@ Chop veggies
 Make chow mein noodles
 1. Follow instructions on package 
 
-##Non paralellizable steps 
+## Non paralellizable steps 
 1. Cut chicken into bite size strips 
 2. Heat pan with oil over medium heat. 
 3. Cook chicken in the oil until golden brown
