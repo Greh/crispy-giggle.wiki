@@ -4,7 +4,7 @@
 * 2 cups of cabbage 
 * 1 large carrot
 * 1/2 batch green onions
-* 2 garlic cloves
+* 2 garlic cloves   
 Optional:
 * bean sprouts 
 
@@ -16,6 +16,7 @@ Optional:
 * 1 tbsp granulated sugar 
 
 # Instructions
+Much like stir fry, most of the steps are parallelizable and then everything is combined at the end 
 
 ##Order independent and parallelizable steps 
 
