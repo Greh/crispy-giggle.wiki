@@ -2,7 +2,7 @@
 * 1lb chicken
 * spinach
 * cherry tomatoes 
-* 6 oz penne pasta (look it up to find out what shape that is) 
+* 6 oz penne pasta (penne is the name of the shape, look it up) 
 * 3 cups of low sodium chicken broth 
 * 3 tbsp of pesto 
 * 2 tbsp of heavy cream (need a replacement) 
@@ -21,5 +21,8 @@ Optional
 6. Add chicken, spinach, sliced tomatoes, pesto, heavy cream, and red pepper flakes 
 7. Stir very briefly and serve 
 8. Add red pepper flakes or grated cheese 
+
+#Notes 
+I need to try this recipe without the cream to see if it still works and/or find a replacement
 
 [Source](https://www.youtube.com/shorts/Y0s6IbUNgfI)
