@@ -5,7 +5,7 @@
 * salt and pepper
 * rice 
 
-###Marinade Ingredients 
+### Marinade Ingredients 
 * 1 tbsp white miso paste
 * 1 tbsp soy sauce 
 * 1 tbsp rice vinegar
