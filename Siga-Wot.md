@@ -7,7 +7,7 @@
 
 # Notes
 Sauce is from [Eleni's Kitchen](https://www.eleniskitchen.com/online-store/mild-kulet)      
-pretty mild, maybe reduce water to 2 cups, maybe add extra berbere     
+pretty mild, maybe reduce water to 2 cups, maybe add extra berbere, maybe use beef stock instead of water     
 
 # Source 
 Got the recipe from the jar of sauce from [Eleni's Kitchen](https://www.eleniskitchen.com/) 
