@@ -24,7 +24,7 @@
 1. Combine dry ingredients: berbere, black pepper, cumin, salt
 2. Add liquids: olive oil and water. I know 1/4 cup seems like a lot, it's not. 
 
-###Chop and prep 
+### Chop and prep 
 1. Make awaze sauce, set aside
 2. Combine salt, pepper, and berbere for steak 
 3. Cut onion and peppers into strips like fajitas, cut the strips shorter about an inch, set aside 
