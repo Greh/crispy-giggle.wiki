@@ -1,3 +1,5 @@
+Time: about 1 hour 
+
 # Ingredients 
 * 2 lb diced chicken thighs, fat cut off
 * 2 medium red onions finely chopped (4 cups)
