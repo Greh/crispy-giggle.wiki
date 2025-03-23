@@ -1,4 +1,5 @@
 # Ingredients 
+## original recipe 
 * 3 cups flour
 * 1/3 cup sugar
 * 1 teaspoon salt
@@ -6,6 +7,8 @@
 * 1/2 teaspoon baking soda
 * 3/4 cup (1 1/2 sticks) unsalted butter
 * 1 cup buttermilk 
+
+## 1 1/2 batch 
 
 * 4 1/2 cups flour
 * 1/2 cup sugar
