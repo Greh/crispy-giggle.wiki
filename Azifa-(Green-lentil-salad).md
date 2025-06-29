@@ -15,6 +15,7 @@
 5. Add salt and black pepper to taste 
 
 Notes: 
-Can be made a day ahead of time and put in the fridge to let flavors absorb into the lentils
+Can be made a day ahead of time and put in the fridge to let flavors absorb into the lentils.  
+Tried it with red jalapeño and it's better with green 
 
 [Eleni's Kitchen cooking class](https://www.eleniskitchen.com/)
