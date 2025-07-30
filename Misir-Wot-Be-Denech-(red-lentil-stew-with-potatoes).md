@@ -11,7 +11,7 @@ Time: about 45 minutes
 * salt 
 
 # Directions 
-1. Chop and measure everything
+1. Chop and measure everything. Make sure the onions are really small 
 2. In a dry pan, on medium low heat, sautee the onions for 5 minutes
 3. Add the oil and cook for 2 minutes
 4. Reduce the heat to low, add berbere, and simmer for 5 minutes, stirring occasionally. 
