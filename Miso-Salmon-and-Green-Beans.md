@@ -26,7 +26,8 @@
 10. Put salmon and green beans on rice 
 
 #Notes
-You have to cook the green beans for longer if they're frozen 
+You have to cook the green beans for longer if they're frozen   
+Internal temp: 145 fahrenheit 
 
 [Source ](https://www.youtube.com/shorts/wTGLwZXJ8kI)
 
