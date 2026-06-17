@@ -21,7 +21,8 @@
 * 1 bay leaf 
 * 2 tbsp oil   
    
-Notes: Count the cloves and cardamom pods so you know how many to remove from the sauce later
+Notes: Count the cloves and cardamom pods   
+so you know how many to remove from the sauce later
 
 ### Sauce 
 * 1 red onion
