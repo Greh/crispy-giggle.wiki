@@ -19,7 +19,7 @@
 * 3 cardamom pods 
 * 1 black cardamom pod (or a pinch) 
 * 1 bay leaf 
-* 2 tbsp oil 
+* 2 tbsp oil   
 Notes: Count the cloves and cardamom pods so you know how many to remove from the sauce later
 
 ### Sauce 
@@ -58,7 +58,7 @@ Let that sit for 20 minutes, then add the rest and let sit for another 30 minute
 
 ### Make Sauce
 0. Take chicken out of fridge
-1. Put ~1 tbsp oil on medium heat until warm. Add whole spices for ~30 seconds
+1. Put ~1 tbsp oil on medium heat until warm. Add whole spices for ~30 seconds   
 Note: Count cloves and cardamom pods so you know how many to remove later
 2. Add chopped onions. Cook for 3 min, until soft, almost golden 
 3. Add garlic and and ginger. Cook for another minute
