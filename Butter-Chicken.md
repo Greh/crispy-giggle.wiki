@@ -2,7 +2,7 @@
 
 * 1.5 lb chicken breasts  
 
-## Chicken Marinade 
+### Chicken Marinade 
 * 3 tbsp plain yogurt 
 * 1 tbsp lemon juice (half a lemon) 
 * 1 tsp ground cumin
@@ -13,7 +13,7 @@
 * 1 tsp salt
 * black pepper to taste (whatever that means) 
 
-## Spices for Blooming 
+### Spices for Blooming 
 * 1 cinnamon stick (or a pinch) 
 * 3 cloves (count them)
 * 3 cardamom pods (count them)
@@ -21,14 +21,14 @@
 * 1 bay leaf 
 * 2 tbsp oil 
 
-## Sauce 
+### Sauce 
 * 1 red onion
 * 4 roma tomatoes 
 * 1/4 cup of coconut milk 
 * 1/2 tbsp chopped garlic
 * 1/2 tbsp ginger 
 
-## More spices for Sauce 
+### More spices for Sauce 
 * 1 tsp ground cumin
 * tsp ground coriander
 * 1/2 tsp turmeric 
