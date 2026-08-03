@@ -3,7 +3,7 @@
 [Gomen](https://github.com/Greh/crispy-giggle/wiki/Gomen-(collard-greens))   
 [Tikil Gomen Alicha](https://github.com/Greh/crispy-giggle/wiki/Tikil-Gomen-Alicha)   
 [Azifa](https://github.com/Greh/crispy-giggle/wiki/Azifa-(Green-lentil-salad))   
-Duba Wot](https://github.com/Greh/crispy-giggle/wiki/Duba-Wot)
+[Duba Wot](https://github.com/Greh/crispy-giggle/wiki/Duba-Wot)
 
 # With Meat
 [Doro wot](https://github.com/Greh/crispy-giggle/wiki/Doro-wot-(Chicken-Stew))    
