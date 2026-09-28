@@ -20,6 +20,7 @@
 
 # Notes    
 Big squares for veggie chopper are fine for the onions, even if there are still in large chunks when you add the peas. It will cook for a long time and turn to mush     
+4 large garlic cloves was not enough garlic, had to add garlic powder at the end 
 
 # Source     
 [Eleni's Kitchen](https://www.eleniskitchen.com/blog/2020/6/3/3jsbcd4hnpugxmalzv83qg4o1mss1s)     
