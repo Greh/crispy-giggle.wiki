@@ -1,4 +1,4 @@
-Time: about 45 minutes
+Time: about 45 minutes (false 2 hours) 
 
 # Ingredients
 * 1/2 cup red lentils
@@ -6,7 +6,7 @@ Time: about 45 minutes
 * 2 diced roma tomatoes
 * 2 yukon gold potatoes, diced
 * 4 tablespoons olive oil, or other cooking oil   
-* 2 tablespoon berbere (or less, it's pretty spicy)       
+* 1.5 tablespoons berbere (2 tablespoons for spicy)      
 * 1 tablespoon minced garlic
 * 1 teaspoon minced ginger
 * salt 
